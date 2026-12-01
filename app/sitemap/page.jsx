@@ -1,5 +1,5 @@
 import Link from "next/link";
-import LegalPageLayout from "../_components/LegalPageLayout";
+import LegalPageLayout, { LegalSection } from "../../components/LegalPageLayout";
 
 export const metadata = {
   title: "Sitemap | Open Horizon",

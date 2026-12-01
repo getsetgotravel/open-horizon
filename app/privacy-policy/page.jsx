@@ -1,5 +1,6 @@
 import Link from "next/link";
-import LegalPageLayout, { LegalSection } from "../_components/LegalPageLayout";
+import LegalPageLayout, { LegalSection } from "../../components/LegalPageLayout";
+
 
 export const metadata = {
   title: "Privacy Policy | Open Horizon",
