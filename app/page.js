@@ -26,10 +26,7 @@ import {
   MoveUpRight,
 } from 'lucide-react';
 
-/* =========================================
-   OPEN HORIZON — IMAGE CONFIGURATION
-   Uses your existing PNG images.
-   ========================================= */
+
 
 const images = {
 
@@ -140,17 +137,17 @@ const strengths = [
 ];
 
 const engagements = [
-  'Mobikwik',
-  'Freecharge',
-  'Shriram Global',
-  'BusinessWorld',
-  'Areness Attorneys',
-  'Images Multimedia',
-  'Jaypee Group',
-  'Hitkary Pharmacy',
-  'Pathways Edumarks',
-  'AIMA',
-  'Black Olive Ventures',
+  { name: 'Mobikwik', src: '/images/hero/mobikwik.png' },
+  { name: 'Freecharge', src: '/images/hero/freecharge.png' },
+  { name: 'Shriram Global', src: '/images/hero/shriram-global.png' },
+  { name: 'BusinessWorld', src: '/images/hero/businessworld.png' },
+  { name: 'Areness Attorneys', src: '/images/hero/areness-attorneys.png' },
+  { name: 'Images Multimedia', src: '/images/hero/images-multimedia.png', dark: true },
+  { name: 'Jaypee Group', src: '/images/hero/jaypee-group.png' },
+  { name: 'Hitkary Pharmacy', src: '/images/hero/hitkary-pharmacy.png' },
+  { name: 'Pathways Edumarks', src: null },
+  { name: 'AIMA', src: '/images/hero/aima.png' },
+  { name: 'Black Olive Ventures', src: '/images/hero/black-olive-ventures.png' },
 ];
 
 /* =========================================
@@ -1213,17 +1210,17 @@ function Infrastructure() {
 /* =========================================
    SECTION 04 — PROFESSIONAL ENGAGEMENTS
    ========================================= */
-
 function Associations() {
-  const organisations = [...new Set(engagements)];
+  const organisations = [
+    ...new Map(engagements.map((item) => [item.name, item])).values(),
+  ];
 
   return (
     <section
       id="associations"
-      className="overflow-hidden bg-[#FAF8F3] pt-16 pb-20 md:pt-20 md:pb-24">
-
+      className="overflow-hidden bg-[#FAF8F3] pt-16 pb-20 md:pt-20 md:pb-24"
+    >
       {/* CENTERED INTRO */}
-
       <div className="mx-auto max-w-[1400px] px-6 md:px-14">
         <Reveal>
           <div className="mx-auto max-w-[850px] text-center">
@@ -1242,87 +1239,114 @@ function Associations() {
             {/* HEADING */}
             <h2 className="mt-5 font-[family-name:var(--font-playfair)] text-[clamp(36px,4vw,48px)] font-medium leading-[1.15] tracking-[-0.035em] text-[#15383B]">
               Trusted Across Industries.
-              <br />
-             
             </h2>
 
             {/* DESCRIPTION */}
             <p className="mx-auto mt-5 max-w-[700px] text-[16px] leading-[1.8] text-[#647579]">
-              Our professional engagements span organisations across financial services, media, education, hospitality and diverse corporate sectors, reflecting our extensive industry relationships and professional expertise.
+              Our professional engagements span organisations across
+              financial services, media, education, hospitality and
+              diverse corporate sectors, reflecting our extensive
+              industry relationships and professional expertise.
             </p>
 
           </div>
         </Reveal>
       </div>
 
-      
-{/* OUR CLIENTELE — REFINED CAROUSEL */}
-<div className="relative mt-9 overflow-hidden bg-[#F2F5F1] py-8 md:mt-10 md:py-10">
+      {/* CLIENT LOGO CAROUSEL */}
+      <div className="relative mt-9 overflow-hidden bg-[#F2F5F1] py-8 md:mt-10 md:py-10">
 
-  <style>{`
-    @keyframes clienteleMove {
-      from { transform: translateX(0); }
-      to { transform: translateX(-50%); }
-    }
+        <style>{`
+          @keyframes clienteleMove {
+            from { transform: translateX(0); }
+            to { transform: translateX(-50%); }
+          }
 
-    .clientele-track {
-      display: flex;
-      width: max-content;
-      animation: clienteleMove 45s linear infinite;
-    }
+          .clientele-track {
+            display: flex;
+            width: max-content;
+            animation: clienteleMove 45s linear infinite;
+          }
 
-    .clientele-viewport:hover .clientele-track {
-      animation-play-state: paused;
-    }
+          .clientele-viewport:hover .clientele-track {
+            animation-play-state: paused;
+          }
 
-    @media (prefers-reduced-motion: reduce) {
-      .clientele-track {
-        animation: none;
-      }
+          @media (prefers-reduced-motion: reduce) {
+            .clientele-track {
+              animation: none;
+            }
 
-      .clientele-viewport {
-        overflow-x: auto;
-      }
-    }
-  `}</style>
+            .clientele-viewport {
+              overflow-x: auto;
+            }
+          }
+        `}</style>
 
-  <div className="clientele-viewport overflow-hidden py-3">
+        {/* LEFT FADE */}
+        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-8 bg-gradient-to-r from-[#F2F5F1] to-transparent md:w-20" />
 
-    <div className="clientele-track">
+        {/* RIGHT FADE */}
+        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-8 bg-gradient-to-l from-[#F2F5F1] to-transparent md:w-20" />
 
-      {[0, 1].map((copy) => (
-        <div
-          key={copy}
-          aria-hidden={copy === 1}
-          className="flex shrink-0 gap-5 pr-5"
-        >
-          {organisations.map((name) => (
-            <div
-              key={name}
-              className="group relative flex h-[122px] w-[250px] shrink-0 flex-col justify-center overflow-hidden rounded-[10px] border border-[#DCE5DF] bg-white px-7 shadow-[0_6px_20px_rgba(18,58,49,0.07)] transition-all duration-300 hover:-translate-y-1 hover:border-[#91B9A8] hover:shadow-[0_15px_32px_rgba(18,58,49,0.15)]"
-            >
+        <div className="clientele-viewport overflow-hidden py-3">
+          <div className="clientele-track">
 
-              {/* ACCENT LINE */}
-              <span className="mb-4 h-[2px] w-7 bg-[#087F9D] transition-all duration-300 group-hover:w-14 group-hover:bg-[#176B5C]" />
+            {[0, 1].map((copy) => (
+              <div
+                key={copy}
+                aria-hidden={copy === 1}
+                className="flex shrink-0 gap-5 pr-5"
+              >
+                {organisations.map(({ name, src, dark }) => (
+                  <div
+                    key={name}
+                    className="group relative flex h-[150px] w-[220px] shrink-0 flex-col items-center justify-center overflow-hidden rounded-[10px] border border-[#DCE5DF] bg-white px-5 py-5 text-center shadow-[0_6px_20px_rgba(18,58,49,0.07)] transition-all duration-300 hover:-translate-y-1 hover:border-[#91B9A8] hover:shadow-[0_15px_32px_rgba(18,58,49,0.12)] md:h-[165px] md:w-[250px]"
+                  >
 
-              {/* CLIENT NAME */}
-              <h3 className="font-sans text-[17px] font-semibold leading-[1.4] tracking-[-0.015em] text-[#173E40] transition-colors duration-300 group-hover:text-[#176B5C]">
-                {name}
-              </h3>
+                    {/* CLIENT LOGO */}
+                    {src ? (
+                      <div
+                        className={`relative h-[75px] w-full max-w-[190px] ${
+                          dark ? 'rounded-md bg-[#173D43]' : ''
+                        }`}
+                      >
+                        <Image
+                          src={src}
+                          alt={`${name} logo`}
+                          fill
+                          sizes="190px"
+                          className={`object-contain transition-transform duration-500 group-hover:scale-105 ${
+                            dark ? 'p-3' : 'p-2'
+                          }`}
+                        />
+                      </div>
+                    ) : (
+                      <div className="flex h-[75px] items-center justify-center">
+                        <span className="font-[family-name:var(--font-playfair)] text-[22px] text-[#15383B]">
+                          {name}
+                        </span>
+                      </div>
+                    )}
 
-            </div>
-          ))}
+                    {/* CLIENT NAME */}
+                    {src && (
+                      <h3 className="mt-4 text-[13px] font-medium tracking-[-0.01em] text-[#647579] transition-colors duration-300 group-hover:text-[#176B5C]">
+                        {name}
+                      </h3>
+                    )}
+
+                  </div>
+                ))}
+              </div>
+            ))}
+
+          </div>
         </div>
-      ))}
-
-    </div>
-  </div>
-</div>
-
+      </div>
     </section>
   );
 }
-
 
 /* =========================================
    SECTION 05 — CORPORATE CREDENTIALS

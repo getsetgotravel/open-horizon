@@ -1,15 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
-
 /* OPEN HORIZON — EDITORIAL TYPOGRAPHY */
-
 :root {
   --oh-ocean: #0c3045;
   --oh-forest: #245e3e;
   --oh-ivory: #f8f7f3;
+  --font-inter: 'Inter';
+  --font-playfair: 'Playfair Display';
 }
 
 body {

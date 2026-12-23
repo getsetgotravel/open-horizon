@@ -1,0 +1,68 @@
+OPEN HORIZON — CLIENT LOGOS
+17 December 2026
+
+10 separate transparent PNG logo files, sourced from brand-operated sites or
+a group company's official website. No generative AI or redraws were used.
+The logos were converted to PNG, transparent exterior padding was trimmed,
+and flat raster backgrounds were removed where necessary.
+
+FILE / ORIGINAL ASSET URL / NOTES
+
+mobikwik.png
+https://www.mobikwik.com/assets/images/mbk-logo.svg
+Official vector artwork, rendered at high resolution. Original transparency.
+
+freecharge.png
+https://pa-cdn.freecharge.in/pwa-static/pwa/images/header/fc-logo-revamped.svg?imwidth=150
+Linked from https://www.freecharge.in/. Current Freecharge by Axis Bank logo.
+Official vector rendered at high resolution. Original transparency.
+
+shriram-global.png
+https://srgsgurugram.com/images/logo.webp
+Shri Ram Global School, Gurugram. Assumption: this is the client's intended
+Shriram Global brand; please confirm. Official transparent artwork.
+
+businessworld.png
+https://static.businessworld.in/bw-main-logo.png
+Linked from https://www.businessworld.in/. Official transparent artwork.
+
+areness-attorneys.png
+https://arenesslaw.com/wp-content/uploads/2023/05/popup-logo.png
+Official Areness logo with dark tagline; original transparency. Lower-resolution
+source, selected for legibility against a light website background.
+
+images-multimedia.png
+https://www.imagesgroup.in/images/logo-images.png
+Official IMAGES Group website logo. Flat black background removed. Original
+white/red lettering is best displayed on a dark surface. Low-resolution source.
+
+jaypee-group.png
+https://www.jppowerventures.com/wp-content/uploads/2021/07/jaypeegroup-logo.jpg
+Jaypee Group logo from the official Jaiprakash Power Ventures website.
+Flat white background removed; slight compression/edge artifacts may remain.
+Low-resolution source; best displayed on light backgrounds.
+
+hitkary-pharmacy.png
+https://hitkary.in/cdn/shop/files/chandan_sir_hitkary_logo.png?v=1748116444
+Official Hitkary Pharmacy site artwork; original transparency.
+
+aima.png
+https://www.aima.in/img/logo.png
+Official All India Management Association website header; current platinum
+jubilee (1957–2027) lockup retained, with original transparency.
+
+black-olive-ventures.png
+https://www.blackoliveventures.com/assets/images/logo/logo.png
+Official Black Olive Ventures site artwork; original transparency.
+
+NOT INCLUDED — verification pending
+
+Pathways Edumarks (likely Pathways Edumark LLP, ABZ-5081):
+Exact legal entity logo could not be verified from an official source.
+Pathways Schools has a corporate brand kit at
+https://www.pathwaysnoida.edu.in/branding-docket
+but the exact LLP's use of this logo is not confirmed. No substitute included.
+
+Website note: Please confirm the client identity and permission to display each
+logo. Original design colours were retained; background removal from the two
+opaque raster files necessarily involved processing anti-aliased edges.
